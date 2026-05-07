@@ -3,7 +3,7 @@
 A personal portfolio website showcasing my skills, services, and projects. I'm Yash Vishwakarma, a Web Developer, UI/UX Designer, and Automation & AI Developer.
 
 ## Live Link
-[View the live portfolio here]https://my-portfolio-dployed.vercel.app/
+https://my-portfolio-dployed.vercel.app/
 
 ## Features
 * **About Me**: A section introducing myself, my background, and my passion for creating functional web solutions.
